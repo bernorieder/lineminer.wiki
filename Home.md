@@ -4,7 +4,7 @@ A tool for "distant reading" via word searches in temporalized text files, for e
 
 # Requirements
 
-Lineminer uses basic PHP for server-side processing and JavaScript for interface and visualization. An SSD is recommended when working with larger files.
+Lineminer uses basic PHP (> 5.3) for server-side processing and JavaScript for interface and visualization. An SSD is recommended when working with larger files.
 
 # Installation
 
