@@ -17,4 +17,4 @@ The data files to analyze should be uploaded (via FTP) to /data and need to have
 * YouYube Data Tools comment files
 * DMI-TCAT exports
 
-Additional stopword files can be added to /stopwords, using the stopwords_nameoflanguage.txt naming scheme. Stopword files should contain one word per line.
+Additional stopword files can be added to /stopwords, using the stopwords_nameoflanguage.txt naming scheme. Stopword files should contain one word per line. There are some stopword files to be found [here](http://www.semantikoz.com/blog/free-stop-word-lists-in-23-languages/).
